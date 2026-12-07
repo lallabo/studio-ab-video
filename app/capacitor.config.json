@@ -1,0 +1,6 @@
+{
+  "appId": "it.studioabadvisory.video",
+  "appName": "Studio AB Video",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#0b121d" }
+}
