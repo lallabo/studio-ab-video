@@ -12,15 +12,15 @@ jobs:
       run:
         working-directory: app
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 21
-      - uses: android-actions/setup-android@v3
+      # l'SDK Android è già installato sul server di GitHub
       - name: Notebook del motore aggiornato
         run: python3 ../tools/build_notebook.py
       - name: Installa e compila l'app
@@ -36,7 +36,7 @@ jobs:
           npx --yes @capacitor/assets generate --android --iconBackgroundColor '#0b121d' --splashBackgroundColor '#0b121d' || echo "icona predefinita"
           npx cap sync android
       - name: Compila APK
-        run: cd android && ./gradlew assembleDebug --no-daemon -q
+        run: cd android && chmod +x gradlew && ./gradlew assembleDebug --no-daemon --stacktrace
       - name: Rinomina
         run: cp android/app/build/outputs/apk/debug/app-debug.apk ../Studio-AB-Video.apk
       - uses: actions/upload-artifact@v4
