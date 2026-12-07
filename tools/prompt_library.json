@@ -1,0 +1,1966 @@
+{
+ "fonte": "Classificazione ripresa da shortyedit.com/use-cases (dicembre 2026); testi scritti da Studio AB.",
+ "categorie": [
+  {
+   "id": "immobiliare",
+   "nome": "Immobiliare – annunci",
+   "sito": "Real estate listings",
+   "sottocategorie": [
+    "Vendita",
+    "Affitto",
+    "Open house",
+    "Lusso / off market",
+    "Nuova costruzione"
+   ],
+   "nota": "Per gli annunci immobiliari usa anche lo strumento dedicato «Annuncio immobiliare».",
+   "brief": [
+    {
+     "titolo": "Reel «Appena in vendita»",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Reel verticale di 20 secondi con le clip del sopralluogo. Ordine: facciata, ingresso, soggiorno, cucina, camera principale, esterno o vista. Mostra i dati principali (m², locali, bagni, prezzo) come etichette pulite che compaiono una alla volta. Tagli a tempo di musica, nome di ogni ambiente in sovrimpressione, chiusura con il mio cartello contatti. Non modificare stanze né viste reali."
+    },
+    {
+     "titolo": "Tour completo per il sito",
+     "durata": 60,
+     "formato": "16:9",
+     "prompt": "Video orizzontale per la pagina dell'immobile: prima le inquadrature larghe di ogni ambiente, poi i dettagli. Ritmo calmo, dissolvenze morbide, nessun effetto veloce. Etichetta discreta con il nome di ogni ambiente. Chiudi con planimetria o vista esterna e i miei contatti."
+    },
+    {
+     "titolo": "Annuncio affitto",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Reel per affitto: apri con l'ambiente più luminoso, poi le stanze in ordine di visita con piccole etichette numerate. Look caldo e naturale. Metti in evidenza canone, disponibilità e arredamento. Chiusura con l'invito a prenotare la visita."
+    },
+    {
+     "titolo": "Open house",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Video per l'open house: 3-4 inquadrature migliori dell'immobile, poi data, orario e indirizzo scritti grandi e ben leggibili, ripetuti nel finale. Ritmo vivace ma pulito."
+    },
+    {
+     "titolo": "Versione senza marchio",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Stesso tour ma senza nomi, loghi, contatti né cartelli promozionali: solo immagini, nomi degli ambienti e dati dell'immobile. Serve da inviare a colleghi o portali che non accettano il marchio."
+    },
+    {
+     "titolo": "Off market riservato",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video elegante e discreto per un immobile off market: niente indirizzo, niente viste che rendano riconoscibile la facciata o la via. Dettagli di materiali, luce, spazi e vista. Testo d'apertura «Opportunità riservata», chiusura con «Informazioni solo su richiesta» e i miei contatti."
+    },
+    {
+     "titolo": "Agente in camera + tour",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Apri con me che parlo in camera (togli pause ed esitazioni), poi le immagini dell'immobile che illustrano quello che dico, nello stesso ordine. Sottotitoli dinamici sulle mie parole. Chiudi di nuovo su di me con l'invito a contattarmi."
+    },
+    {
+     "titolo": "Tre video da un immobile",
+     "durata": 45,
+     "formato": "16:9",
+     "prompt": "Dalle stesse clip prepara una panoramica orizzontale per il sito; poi esporta anche il formato 9:16 per i social. Stesso ordine degli ambienti, testi adattati a ciascun formato."
+    }
+   ]
+  },
+  {
+   "id": "immobiliare_stili",
+   "nome": "Immobiliare – stili",
+   "sito": "Real estate · community edits",
+   "sottocategorie": [
+    "Villa",
+    "Attico",
+    "Casa sul lago",
+    "Chalet",
+    "Casale"
+   ],
+   "nota": "Stili ripresi dagli esempi della community su shortyedit.com/real-estate, descritti con parole nostre.",
+   "brief": [
+    {
+     "titolo": "Dal giorno alla sera",
+     "durata": 16,
+     "formato": "9:16",
+     "prompt": "Alterna la stessa inquadratura di giorno e al crepuscolo con un passaggio netto, poi volo sopra piscina e giardino. Musica d'atmosfera."
+    },
+    {
+     "titolo": "Arrivo all'ora d'oro",
+     "durata": 20,
+     "formato": "16:9",
+     "prompt": "Arrivo all'immobile con luce radente del tramonto, salita delle scale, ingresso nel salotto. Movimenti lenti e caldi."
+    },
+    {
+     "titolo": "Cucina d'atmosfera",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Tour dai toni scuri e contrastati con passaggi a frusta (whip) tra un ambiente e l'altro, partendo dalla cucina."
+    },
+    {
+     "titolo": "Attraverso le porte",
+     "durata": 17,
+     "formato": "9:16",
+     "prompt": "Ogni passaggio avviene attraversando una porta: soggiorno, camera, cucina. Movimento continuo in avanti."
+    },
+    {
+     "titolo": "Prezzo in apertura",
+     "durata": 29,
+     "formato": "9:16",
+     "prompt": "Apri con il prezzo grande al centro, poi facciata e vista sul lago o sul paesaggio, poi gli interni."
+    },
+    {
+     "titolo": "Villa con vista mare",
+     "durata": 16,
+     "formato": "16:9",
+     "prompt": "Tour della villa che chiude con il tramonto sul mare dalla terrazza. Ritmo lento, look caldo."
+    },
+    {
+     "titolo": "Dall'alto agli interni",
+     "durata": 14,
+     "formato": "9:16",
+     "prompt": "Parti dalla ripresa aerea dell'edificio e scendi fino a entrare negli interni, senza stacchi bruschi."
+    },
+    {
+     "titolo": "Lucernario e piscina",
+     "durata": 14,
+     "formato": "9:16",
+     "prompt": "Tre momenti: luce dal lucernario, piscina, terrazza. Tagli a tempo, finale sulla terrazza."
+    },
+    {
+     "titolo": "Dati scritti negli ambienti",
+     "durata": 30,
+     "formato": "16:9",
+     "prompt": "Scrivi i dati dell'immobile dentro le stanze, come se fossero sulle pareti: superficie, camere, bagni, uno per ambiente."
+    },
+    {
+     "titolo": "Indirizzo e stanze",
+     "durata": 12,
+     "formato": "9:16",
+     "prompt": "Indirizzo o zona in apertura, poi ogni stanza con il suo nome in sovrimpressione. Look autunnale caldo."
+    },
+    {
+     "titolo": "Lago dal giorno alla notte",
+     "durata": 21,
+     "formato": "9:16",
+     "prompt": "La casa sul lago passa dal giorno alla notte: luci interne che si accendono, riflessi sull'acqua."
+    },
+    {
+     "titolo": "Prima pagina di giornale",
+     "durata": 16,
+     "formato": "16:9",
+     "prompt": "L'immobile appare come foto di copertina su una prima pagina di giornale, poi il video si apre a tutto schermo sul tour."
+    },
+    {
+     "titolo": "Interni poi drone",
+     "durata": 14,
+     "formato": "9:16",
+     "prompt": "Prima gli interni, poi le riprese aeree di giardino e piscina come gran finale."
+    },
+    {
+     "titolo": "Villa bianca moderna",
+     "durata": 14,
+     "formato": "9:16",
+     "prompt": "Tour pulito e luminoso di architettura moderna, chiusura con la vista dall'alto."
+    },
+    {
+     "titolo": "Arrivo in grande stile",
+     "durata": 16,
+     "formato": "9:16",
+     "prompt": "Arrivo spettacolare (elicottero, auto o barca se presenti nelle clip), scalinata, tramonto."
+    },
+    {
+     "titolo": "Casa nel bosco",
+     "durata": 19,
+     "formato": "16:9",
+     "prompt": "Riprese aeree sul bosco, titolo con la via o la località scritto sopra il paesaggio, poi l'edificio."
+    },
+    {
+     "titolo": "Chalet d'inverno",
+     "durata": 10,
+     "formato": "16:9",
+     "prompt": "Chalet innevato al crepuscolo, luci calde alle finestre, pochi tagli e lenti."
+    },
+    {
+     "titolo": "Indirizzo sullo skyline",
+     "durata": 17,
+     "formato": "9:16",
+     "prompt": "La zona o l'indirizzo compare sopra lo skyline della città, poi si entra nell'attico fino alla terrazza."
+    },
+    {
+     "titolo": "Ti sta chiamando",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Apri con una finta chiamata in arrivo «La tua nuova casa ti sta chiamando», poi tour veloce con sottotitoli."
+    },
+    {
+     "titolo": "Il grande ingresso",
+     "durata": 12,
+     "formato": "9:16",
+     "prompt": "Tour di un attico con il nome di ogni spazio scritto in elegante maiuscolo."
+    },
+    {
+     "titolo": "Architettura e luce",
+     "durata": 13,
+     "formato": "9:16",
+     "prompt": "Tour architettonico: linee, luce, materiali, con passaggi a frusta."
+    },
+    {
+     "titolo": "Tenuta di notte",
+     "durata": 10,
+     "formato": "9:16",
+     "prompt": "Tenuta al crepuscolo: ripresa aerea, piscina illuminata, facciata. Breve e d'impatto."
+    },
+    {
+     "titolo": "Lampi di luce bianca",
+     "durata": 12,
+     "formato": "9:16",
+     "prompt": "Dalla piscina al drone, con transizioni a lampo di luce bianca tra una scena e l'altra."
+    },
+    {
+     "titolo": "Fronte e retro",
+     "durata": 12,
+     "formato": "9:16",
+     "prompt": "Confronto tra facciata principale e lato giardino, con etichette «Fronte» e «Retro»."
+    },
+    {
+     "titolo": "Film panoramico",
+     "durata": 14,
+     "formato": "21:9",
+     "prompt": "Film ultra-panoramico della casa, ritmo lento, logo solo nel finale."
+    },
+    {
+     "titolo": "Tagli triangolari al tramonto",
+     "durata": 12,
+     "formato": "16:9",
+     "prompt": "Casa al crepuscolo con transizioni a forma geometrica e chiusura aerea."
+    },
+    {
+     "titolo": "Architettura in cornice",
+     "durata": 11,
+     "formato": "16:9",
+     "prompt": "La casa vista attraverso una cornice (porta, finestra, pergola), poi si avanza oltre la cornice."
+    },
+    {
+     "titolo": "Parola per parola",
+     "durata": 6,
+     "formato": "16:9",
+     "prompt": "Intro brevissima: una frase che compare parola per parola sopra le immagini della villa."
+    },
+    {
+     "titolo": "Studio d'interni",
+     "durata": 12,
+     "formato": "4:3",
+     "prompt": "Reel di interior design: dettagli di arredi e materiali, nome dello studio che compare in dissolvenza."
+    },
+    {
+     "titolo": "Intro stroboscopica",
+     "durata": 3,
+     "formato": "16:9",
+     "prompt": "Intro di 3 secondi in bianco e nero con lampi rapidi, da mettere prima del tour."
+    }
+   ]
+  },
+  {
+   "id": "venues-stays",
+   "nome": "Soggiorni, piscine e location",
+   "sito": "Stays, pools & venue tours",
+   "sottocategorie": [
+    "Case vacanza",
+    "Ville al mare",
+    "Boutique hotel",
+    "Agriturismi e country house",
+    "Location per matrimoni"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Percorso d'arrivo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Segui il percorso reale dell'ospite dall'ingresso fino alla camera o allo spazio principale, in ordine, senza salti."
+    },
+    {
+     "titolo": "Rivelazione della vista",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Parti dall'interno e lascia il tempo giusto al passaggio verso la vista esterna: è il momento clou, non tagliarlo."
+    },
+    {
+     "titolo": "Un solo servizio",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Concentrati su un solo servizio (piscina, spa, colazione, terrazza): dettagli e uso reale da parte degli ospiti."
+    },
+    {
+     "titolo": "Invito a prenotare",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Racconta in breve l'esperienza del soggiorno e chiudi con le informazioni per prenotare, ben leggibili."
+    },
+    {
+     "titolo": "Atmosfera serale",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Luci della sera, spazi comuni, momenti di relax: ritmo lento e look caldo."
+    },
+    {
+     "titolo": "Tour senza testo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Tour completo senza didascalie, titoli né loghi: solo immagini e suono."
+    },
+    {
+     "titolo": "Storia della visita",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Mini storia: arrivo, un'attività, una scena finale che chiude il soggiorno."
+    },
+    {
+     "titolo": "Allestimento prima/dopo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Mostra lo spazio prima e dopo la preparazione o l'allestimento, dalla stessa angolazione."
+    },
+    {
+     "titolo": "Tour per il sito",
+     "durata": 45,
+     "formato": "16:9",
+     "prompt": "Inquadrature larghe per far capire disposizione degli spazi e dintorni, ritmo calmo."
+    },
+    {
+     "titolo": "Aggiornamento di stagione",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Usa solo riprese recenti della stagione attuale e aggiorna date e offerte nel finale."
+    }
+   ]
+  },
+  {
+   "id": "event-promos",
+   "nome": "Biglietti e teaser di eventi",
+   "sito": "Event tickets & teasers",
+   "sottocategorie": [
+    "Serate in discoteca",
+    "Festival universitari",
+    "DJ ospiti",
+    "Serate di musica dal vivo",
+    "Workshop di danza"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Lancio biglietti",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Apri con i momenti migliori dell'edizione passata, poi annuncia la prossima data e dove comprare i biglietti."
+    },
+    {
+     "titolo": "Annuncio del programma",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Presenta il programma confermato abbinando a ogni artista o istruttore la sua clip."
+    },
+    {
+     "titolo": "Presentazione del locale",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Entra dall'ingresso, mostra cosa succede dentro e chiudi con l'invito a partecipare."
+    },
+    {
+     "titolo": "Promemoria biglietti",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Un solo motivo per venire, poi data e messaggio sui biglietti chiaro e leggibile."
+    },
+    {
+     "titolo": "Apertura con esibizione",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Apri con un'esibizione intera, poi nome dell'evento, luogo e data."
+    },
+    {
+     "titolo": "Reazioni del pubblico",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Reazioni reali del pubblico collegate al momento dell'esibizione che le ha provocate."
+    },
+    {
+     "titolo": "Cosa si fa all'evento",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Spiega a chi non c'è mai stato cosa si può fare all'evento, poi l'invito."
+    },
+    {
+     "titolo": "Teaser senza testo",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Teaser solo immagini e musica, lasciando spazio per aggiungere date e biglietti."
+    },
+    {
+     "titolo": "Storia per le prenotazioni",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Un solo motivo per partecipare e tempo sufficiente per leggere il messaggio di prenotazione."
+    },
+    {
+     "titolo": "Annuncio del prossimo evento",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Nuove clip nello stesso stile del video precedente, con i dati confermati del prossimo evento."
+    }
+   ]
+  },
+  {
+   "id": "event-recaps",
+   "nome": "Racconti di eventi e community",
+   "sito": "Event recaps & community",
+   "sottocategorie": [
+    "Giornate sportive",
+    "Incontri al femminile",
+    "Pickleball",
+    "Bocce",
+    "Conferenze aziendali"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Racconto completo",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Racconta la giornata dall'arrivo alla chiusura seguendo le attività principali in ordine."
+    },
+    {
+     "titolo": "Reazioni dei partecipanti",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Apri con una reazione spontanea, poi mostra l'attività e le persone coinvolte."
+    },
+    {
+     "titolo": "Momenti delle attività",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Un momento per ogni attività registrata, così si segue tutta la giornata."
+    },
+    {
+     "titolo": "Foto e video insieme",
+     "durata": 60,
+     "formato": "9:16",
+     "prompt": "Unisci foto e clip in un'unica storia dell'evento, in ordine cronologico."
+    },
+    {
+     "titolo": "Racconto con discorso",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Costruisci il video attorno a un discorso registrato, illustrato con le clip dell'evento."
+    },
+    {
+     "titolo": "Racconto senza testo",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Solo immagini e audio, senza titoli né sottotitoli."
+    },
+    {
+     "titolo": "Dietro le quinte",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Allestimento e persone (staff, volontari) che hanno reso possibile l'evento."
+    },
+    {
+     "titolo": "Momenti salienti brevi",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Un'attività completa e alcune reazioni collegate, conciso."
+    },
+    {
+     "titolo": "Racconto per il sito",
+     "durata": 60,
+     "formato": "16:9",
+     "prompt": "Inquadrature larghe che mostrano bene persone, ambiente e attività principali."
+    },
+    {
+     "titolo": "Serie di eventi",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Stessa introduzione degli episodi precedenti, con attività, persone e chiusura di questo evento."
+    }
+   ]
+  },
+  {
+   "id": "restaurant-reels",
+   "nome": "Ristoranti, caffè e bar",
+   "sito": "Restaurants, cafés & bars",
+   "sottocategorie": [
+    "Bistrot",
+    "Cocktail bar",
+    "Feste al ristorante",
+    "Caffetterie",
+    "Menu di stagione"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Dalla preparazione al servizio",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Segui un piatto o un drink dalla preparazione fino al servizio in tavola."
+    },
+    {
+     "titolo": "Atmosfera senza testo",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Preparazione, dettagli di cibo e bevande, atmosfera del locale, senza testo."
+    },
+    {
+     "titolo": "Il piatto firma",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Una sola specialità: preparazione e chiusura sulla porzione servita."
+    },
+    {
+     "titolo": "Esperienza del cliente",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Il percorso del cliente dall'arrivo fino al piatto o al drink."
+    },
+    {
+     "titolo": "Promozione del menu",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Metti in evidenza una voce del menu e chiudi con offerta e informazioni per prenotare."
+    },
+    {
+     "titolo": "Gesto tecnico in primo piano",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Tieni visibile il gesto tecnico in cucina o al banco prima della presentazione finale."
+    },
+    {
+     "titolo": "Due voci del menu",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Due piatti o drink presentati separatamente, ciascuno con il suo nome corretto."
+    },
+    {
+     "titolo": "Invito al weekend",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Cibo, bevande e ambiente, poi le informazioni per il weekend."
+    },
+    {
+     "titolo": "Video per tutti i canali",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Tieni cibo e testi lontano dai bordi, così il video funziona su ogni social."
+    },
+    {
+     "titolo": "Festa di un traguardo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Locale e menu insieme a una celebrazione reale per un traguardo confermato."
+    }
+   ]
+  },
+  {
+   "id": "weddings-proposals",
+   "nome": "Matrimoni, proposte e anniversari",
+   "sito": "Weddings, proposals & anniversaries",
+   "sottocategorie": [
+    "Proposte di matrimonio",
+    "Matrimoni",
+    "Anniversari",
+    "Fidanzamenti",
+    "Portfolio wedding planner"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Reazioni autentiche",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Tieni la prima reazione vera e mostra il momento che l'ha provocata."
+    },
+    {
+     "titolo": "Storia della celebrazione",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "In ordine cronologico, dall'ambientazione alla conclusione."
+    },
+    {
+     "titolo": "Preparativi e dettagli",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Preparativi, allestimento e risultato finale."
+    },
+    {
+     "titolo": "Ricordo foto e video",
+     "durata": 60,
+     "formato": "9:16",
+     "prompt": "Foto scelte e clip insieme, rispettando l'ordine di persone e momenti."
+    },
+    {
+     "titolo": "Reel breve",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Un solo momento emozionante fino alla reazione o alla festa."
+    },
+    {
+     "titolo": "Film senza testo",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Solo immagini e audio, senza titoli né didascalie."
+    },
+    {
+     "titolo": "Le loro parole",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Costruisci il video attorno a un discorso, brindisi o promessa, completo."
+    },
+    {
+     "titolo": "Dettagli e decorazioni",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Fiori, ricordi e dettagli collegati alle persone e ai momenti a cui appartengono."
+    },
+    {
+     "titolo": "Momenti nostalgici",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Ritmo dolce, momenti spontanei, volti e gesti importanti sempre chiari."
+    },
+    {
+     "titolo": "Versione per la revisione",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Prepara il video per la revisione e correggi il titolo o il nome indicato."
+    }
+   ]
+  },
+  {
+   "id": "fashion-campaigns",
+   "nome": "Lanci e collezioni moda",
+   "sito": "Fashion launches & collections",
+   "sottocategorie": [
+    "Couture",
+    "Abbigliamento sportivo",
+    "Vintage d'archivio",
+    "Streetwear",
+    "Accessori"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Presentazione della collezione",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Capo o accessorio con inquadrature intere, dettagli e movimento."
+    },
+    {
+     "titolo": "Movimento e tessuto",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Montaggio costruito su passi, giri e movimento del tessuto."
+    },
+    {
+     "titolo": "Un look completo",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Dal look intero ai dettagli e ritorno al look intero."
+    },
+    {
+     "titolo": "Primi piani di prodotto",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Collega i dettagli di materiale e lavorazione alla vista completa."
+    },
+    {
+     "titolo": "Dietro le quinte",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Preparazione e momenti del set prima del look finale."
+    },
+    {
+     "titolo": "Campagna senza testo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Nessun titolo né didascalia, pronto per la grafica del marchio."
+    },
+    {
+     "titolo": "Storia di lancio",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Un look o accessorio e chiusura con il messaggio di lancio."
+    },
+    {
+     "titolo": "Condizioni del capo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Mostra condizioni e dettagli senza tagli rapidi che li nascondano."
+    },
+    {
+     "titolo": "Serie settimanale",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Stile di montaggio costante, una sequenza per ogni nuovo look."
+    },
+    {
+     "titolo": "Correzione titoli e grafiche",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Mantieni il capo visibile e modifica solo il titolo o la grafica indicati."
+    }
+   ]
+  },
+  {
+   "id": "beauty-nails",
+   "nome": "Bellezza, unghie e salone",
+   "sito": "Beauty, nail art & salon footage",
+   "sottocategorie": [
+    "Smalto",
+    "Nail art",
+    "Video del salone",
+    "Trucco",
+    "Acconciature"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Prima, processo, risultato",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Aspetto iniziale, un passaggio di applicazione e il risultato finale."
+    },
+    {
+     "titolo": "Tecnica in primo piano",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Inquadratura ravvicinata dell'applicazione, poi il risultato."
+    },
+    {
+     "titolo": "Risultato finale",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Apri con il lavoro finito, poi dettagli e movimento naturale."
+    },
+    {
+     "titolo": "Tutorial passo passo",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Tecnica in ordine, con ogni spiegazione allineata al gesto mostrato."
+    },
+    {
+     "titolo": "Prodotto in uso",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Prodotto o strumento mostrato mentre si usa, poi il risultato."
+    },
+    {
+     "titolo": "Video senza testo",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Dall'inizio al risultato senza didascalie, titoli o loghi."
+    },
+    {
+     "titolo": "Invito all'appuntamento",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Servizio e risultato, poi le informazioni per prenotare."
+    },
+    {
+     "titolo": "Confronto prima/dopo",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Stessa persona da angolazioni simili per far vedere il cambiamento."
+    },
+    {
+     "titolo": "Montaggio da riferimento",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Ritmo preso dal video di riferimento, con i tuoi passaggi e il tuo risultato."
+    },
+    {
+     "titolo": "Vetrina settimanale",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Un appuntamento dall'inizio alla fine nello stile abituale del portfolio."
+    }
+   ]
+  },
+  {
+   "id": "fashion-education",
+   "nome": "Lezioni di stile e spiegazioni visive",
+   "sito": "Fashion lessons & visual explanations",
+   "sottocategorie": [
+    "Scollature",
+    "Sovrapposizioni",
+    "Colori",
+    "Pantaloni e proporzioni",
+    "Accessori"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Tre esempi di stile",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Tre esempi, ciascuno con la sua spiegazione e una vista chiara dell'outfit."
+    },
+    {
+     "titolo": "Frecce ed etichette",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Frecce o etichette sul dettaglio di cui sta parlando chi spiega."
+    },
+    {
+     "titolo": "Lezione narrata",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Spiegazione intatta, inquadrature abbinate a ogni consiglio."
+    },
+    {
+     "titolo": "Confronto tra outfit",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Inquadrature simili per far notare la differenza tra due outfit."
+    },
+    {
+     "titolo": "Un solo consiglio",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Un consiglio, dimostrazione semplice da seguire."
+    },
+    {
+     "titolo": "Lezione senza sottotitoli",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Dimostrazione e spiegazione originali, senza sottotitoli aggiunti."
+    },
+    {
+     "titolo": "Domanda e dimostrazione",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Apri con una domanda, rispondi mostrando i tuoi esempi."
+    },
+    {
+     "titolo": "Dettaglio spiegato",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Dal look intero al dettaglio di cui si parla, poi ritorno al look."
+    },
+    {
+     "titolo": "Serie di lezioni",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Episodio che segue il formato della serie con contenuti propri."
+    },
+    {
+     "titolo": "Correzione didascalie",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Controlla il montaggio con il testo e correggi la didascalia o la grafica indicata."
+    }
+   ]
+  },
+  {
+   "id": "product-demos",
+   "nome": "Dimostrazioni di prodotto",
+   "sito": "Physical product demonstrations",
+   "sottocategorie": [
+    "Accessori per bevande",
+    "Dispositivi per la casa",
+    "Skincare",
+    "Orologi",
+    "Gioielli"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Prodotto in uso",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Quando serve, come si usa e chiusura sul risultato visibile."
+    },
+    {
+     "titolo": "Una sola funzione",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Una funzione visibile e dove si trova sul prodotto."
+    },
+    {
+     "titolo": "Apertura e primo uso",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Sequenza reale di apertura o preparazione fino al primo utilizzo."
+    },
+    {
+     "titolo": "Dal montaggio al risultato",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Montaggio, comandi o gesti in ordine prima del risultato."
+    },
+    {
+     "titolo": "Pubblicità breve",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Prodotto in uso, un solo beneficio e un invito all'azione."
+    },
+    {
+     "titolo": "Video senza testo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Dimostrazione senza didascalie, titoli o loghi."
+    },
+    {
+     "titolo": "Dimensioni e maneggevolezza",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Prodotto tenuto in mano o indossato, per capirne misura e comodità."
+    },
+    {
+     "titolo": "Più angolazioni",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Viste d'insieme e primi piani dello stesso articolo."
+    },
+    {
+     "titolo": "Lancio del prodotto",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Il prodotto reale con il messaggio di lancio."
+    },
+    {
+     "titolo": "Correzione del titolo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Correggi solo il titolo, la didascalia o la grafica indicati."
+    }
+   ]
+  },
+  {
+   "id": "service-proof",
+   "nome": "Servizi per la casa e risultati visibili",
+   "sito": "Home services & visible results",
+   "sottocategorie": [
+    "Pulizia grondaie",
+    "Sgombero rifiuti",
+    "Pulizia esterni",
+    "Disinfestazione",
+    "Ristrutturazioni"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Prima e dopo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Lo stesso spazio prima e dopo il lavoro, dalla stessa angolazione."
+    },
+    {
+     "titolo": "Lavoro in corso",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Avanzamento del lavoro con almeno un'azione completa."
+    },
+    {
+     "titolo": "Risultato in apertura",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Apri con il lavoro finito, poi mostra com'era all'inizio."
+    },
+    {
+     "titolo": "Squadra al lavoro",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Presenta la squadra attraverso momenti reali di lavoro."
+    },
+    {
+     "titolo": "Risultati da vicino",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Confronto ravvicinato di una zona o superficie."
+    },
+    {
+     "titolo": "Richiesta preventivo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Un lavoro reale e chiusura con come chiedere un preventivo."
+    },
+    {
+     "titolo": "Video senza testo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Fasi del lavoro senza didascalie, titoli o loghi."
+    },
+    {
+     "titolo": "Aggiornamento lavori",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Fase attuale e cosa resta da fare (utile per i cantieri)."
+    },
+    {
+     "titolo": "Montaggio da riferimento",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Ritmo dal riferimento, sequenza reale del lavoro."
+    },
+    {
+     "titolo": "Serie di lavori finiti",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Formato portfolio: luogo, riprese e risultato di ogni lavoro."
+    }
+   ]
+  },
+  {
+   "id": "software-game-demos",
+   "nome": "Software, giochi e registrazioni schermo",
+   "sito": "Software, games & screen recordings",
+   "sottocategorie": [
+    "Software per planimetrie",
+    "Simulatori di drone",
+    "Videogiochi",
+    "Software musicali",
+    "Dashboard e report"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Inizio, azione, risultato",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Schermata iniziale, un'interazione completa e il risultato reale."
+    },
+    {
+     "titolo": "Una funzione",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Un solo comando o azione e il suo effetto."
+    },
+    {
+     "titolo": "Risultato in apertura",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Apri con il risultato, poi mostra l'azione che lo ha prodotto."
+    },
+    {
+     "titolo": "Momento breve",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Una funzione o un momento di gioco in un video breve."
+    },
+    {
+     "titolo": "Demo narrata",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Azioni a schermo abbinate alla spiegazione registrata."
+    },
+    {
+     "titolo": "Demo leggibile da telefono",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Ingrandisci comandi e dettagli perché si leggano sul telefono."
+    },
+    {
+     "titolo": "Video senza testo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Montaggio chiaro senza didascalie, titoli o loghi."
+    },
+    {
+     "titolo": "Flusso di lavoro",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Situazione di partenza, passaggi registrati e risultato."
+    },
+    {
+     "titolo": "Montaggio da riferimento",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Ritmo dal riferimento, azioni e risultati reali."
+    },
+    {
+     "titolo": "Demo aggiornata",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Sostituisci riprese o etichette vecchie con quelle aggiornate."
+    }
+   ]
+  },
+  {
+   "id": "expert-brand",
+   "nome": "Esperti, fondatori e formazione",
+   "sito": "Experts, founders & educational brands",
+   "sottocategorie": [
+    "Video del fondatore",
+    "Consigli di orientamento",
+    "Lezioni di lingua",
+    "Lezioni di business",
+    "Tutorial"
+   ],
+   "nota": "Molto adatta ai video in cui parli tu (consigli su aste, NPL, off market).",
+   "brief": [
+    {
+     "titolo": "Una domanda, una risposta",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Apri con una domanda reale e tieni tutta la spiegazione necessaria a rispondere."
+    },
+    {
+     "titolo": "Sottotitoli leggibili",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Sottotitoli brevi con le parole esatte, volto e immagini sempre leggibili."
+    },
+    {
+     "titolo": "Via pause e ripetizioni",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Togli silenzi e frasi ripetute, tieni i pensieri completi e le pause naturali."
+    },
+    {
+     "titolo": "Spiegazione con esempi",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Abbina ogni punto all'esempio o alla dimostrazione che lo illustra."
+    },
+    {
+     "titolo": "Presentazione del servizio",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Il servizio in pochi punti chiari e chiusura con il passo successivo."
+    },
+    {
+     "titolo": "Serie formativa",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Intro e chiusura abituali, spiegazione dell'episodio completa."
+    },
+    {
+     "titolo": "Discorso senza grafiche",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Discorso originale senza sottotitoli, titoli o grafiche aggiunti."
+    },
+    {
+     "titolo": "Storia personale",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Una frase personale autentica collegata a clip del tuo lavoro."
+    },
+    {
+     "titolo": "Montaggio da riferimento",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Ritmo o stile dei sottotitoli dal riferimento, parole ed esempi tuoi."
+    },
+    {
+     "titolo": "Correzione sottotitoli",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Confronta con il testo e correggi il sottotitolo o titolo indicato."
+    }
+   ]
+  },
+  {
+   "id": "interviews-reactions",
+   "nome": "Interviste e reazioni",
+   "sito": "Interviews & reaction formats",
+   "sottocategorie": [
+    "Interviste sui profumi",
+    "Interviste in strada",
+    "Interviste sportive",
+    "Interviste al team",
+    "Feedback sul prodotto"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Una persona risponde",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Dalla domanda alla risposta completa e alla reazione finale di una persona."
+    },
+    {
+     "titolo": "Tre punti di vista",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Le risposte di tre persone, ogni frase con il suo autore."
+    },
+    {
+     "titolo": "Una domanda, tante risposte",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Fai la domanda una volta, poi alterna risposte brevi ma complete."
+    },
+    {
+     "titolo": "Apertura con reazione",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Apri con una reazione autentica, poi domanda e contesto."
+    },
+    {
+     "titolo": "Camera e telefono",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Usa le riprese da telefono solo dove si riferiscono alla stessa persona e allo stesso momento."
+    },
+    {
+     "titolo": "Risposte complete",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Frasi complete e pause significative."
+    },
+    {
+     "titolo": "Intervista senza didascalie",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Sequenza coerente con le voci originali, senza didascalie."
+    },
+    {
+     "titolo": "Serie di interviste",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Stile della serie, ritmo dato da risposte e reazioni dell'episodio."
+    },
+    {
+     "titolo": "Momento clou",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Una domanda, una risposta chiara e la reazione che segue."
+    },
+    {
+     "titolo": "Correzione nomi e didascalie",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Controlla nomi e didascalie e correggi l'errore indicato."
+    }
+   ]
+  },
+  {
+   "id": "fitness-sports",
+   "nome": "Fitness e movimenti ripresi",
+   "sito": "Fitness classes & filmed movements",
+   "sottocategorie": [
+    "Lezioni di gruppo",
+    "Creator fitness",
+    "Istruttori",
+    "Squadre sportive",
+    "Sport da combattimento"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Movimento completo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Un esercizio visibile dall'inizio alla fine."
+    },
+    {
+     "titolo": "Invito alla lezione",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "L'esperienza reale e chiusura con dettagli di lezione o prenotazione."
+    },
+    {
+     "titolo": "Spiegazione del coach",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Spiegazione registrata abbinata al movimento mostrato."
+    },
+    {
+     "titolo": "Due esercizi",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Due esercizi separati, ciascuno con inizio e fine chiari."
+    },
+    {
+     "titolo": "Allenamento di gruppo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Esercizi e interazioni reali del gruppo per trasmettere l'atmosfera."
+    },
+    {
+     "titolo": "Allenamento senza testo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Movimento facile da seguire, senza didascalie, titoli o loghi."
+    },
+    {
+     "titolo": "Tecnica da vicino",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Un dettaglio tecnico in primo piano collegato al movimento intero."
+    },
+    {
+     "titolo": "Diario di allenamento",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Esercizi e momenti della sessione, senza promettere risultati non mostrati."
+    },
+    {
+     "titolo": "Montaggio da riferimento",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Ritmo dal riferimento, esercizi sempre riconoscibili."
+    },
+    {
+     "titolo": "Serie settimanale",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Struttura abituale con gli esercizi e i momenti migliori della sessione."
+    }
+   ]
+  },
+  {
+   "id": "travel-stories",
+   "nome": "Viaggi e percorsi personali",
+   "sito": "Travel routes & personal journeys",
+   "sottocategorie": [
+    "Escursioni",
+    "Città di mare",
+    "Montagna",
+    "Passeggiate panoramiche",
+    "Vlog di viaggio"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Il viaggio fino alla meta",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Dal punto di partenza fino alla destinazione, in ordine."
+    },
+    {
+     "titolo": "Rivelazione della meta",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Costruisci l'attesa e poi metti in risalto la vista più forte."
+    },
+    {
+     "titolo": "Film senza testo",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Luoghi, persone e movimento raccontano da soli, senza testi."
+    },
+    {
+     "titolo": "Persone e luoghi",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Collega chi viaggia ai luoghi visitati."
+    },
+    {
+     "titolo": "Una sola esperienza",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Una passeggiata o un pasto, raccontati per intero."
+    },
+    {
+     "titolo": "Diario narrato",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Riflessioni registrate abbinate alle immagini dei luoghi descritti."
+    },
+    {
+     "titolo": "Foto e clip di viaggio",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Foto scelte e clip in movimento in un'unica storia."
+    },
+    {
+     "titolo": "Momenti lenti",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Lascia respirare paesaggi e movimenti di camera, tagli semplici."
+    },
+    {
+     "titolo": "Storia breve",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Scena iniziale, un momento del viaggio e la destinazione."
+    },
+    {
+     "titolo": "Serie di episodi",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Stile abituale con luoghi, persone e finale dell'episodio."
+    }
+   ]
+  },
+  {
+   "id": "automotive-action",
+   "nome": "Auto, moto e sport d'acqua",
+   "sito": "Cars, motorcycles & water action",
+   "sottocategorie": [
+    "Rally",
+    "Supercar",
+    "Moto",
+    "Moto d'acqua",
+    "Giornate in pista"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Passaggio completo",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Un solo passaggio intero, con arrivo e uscita, per seguire il veicolo."
+    },
+    {
+     "titolo": "Rivelazione del veicolo",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Da un dettaglio al veicolo intero, poi in movimento."
+    },
+    {
+     "titolo": "Suono originale",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Costruisci il video sui suoni originali di motore, acqua o ambiente."
+    },
+    {
+     "titolo": "Azione senza testo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Veicolo e movimento chiari, senza didascalie, titoli o loghi."
+    },
+    {
+     "titolo": "Dalla preparazione all'azione",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Preparazione, azione registrata e finale reale."
+    },
+    {
+     "titolo": "Montaggio da riferimento",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Ritmo dal riferimento, veicoli e manovre riconoscibili."
+    },
+    {
+     "titolo": "Azione in verticale",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Veicolo o pilota sempre ben inquadrati in verticale."
+    },
+    {
+     "titolo": "Racconto della sessione",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Dalla preparazione all'azione fino al rientro."
+    },
+    {
+     "titolo": "Momento clou breve",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Una sola azione completa con un finale chiaro."
+    },
+    {
+     "titolo": "Correzione del titolo",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Correggi titolo o didascalia lasciando intatto il movimento."
+    }
+   ]
+  },
+  {
+   "id": "personal-stories",
+   "nome": "Ricordi di famiglia e vita quotidiana",
+   "sito": "Family memories & everyday stories",
+   "sottocategorie": [
+    "Ricordi di famiglia",
+    "Visite a casa",
+    "Preparativi (get ready with me)",
+    "Storie con amici",
+    "Giornate di lavoro"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Storia in ordine",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Momenti reali divisi in inizio, sviluppo e finale."
+    },
+    {
+     "titolo": "Attesa e sorpresa",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Prepara la situazione prima di mostrare la sorpresa o la reazione."
+    },
+    {
+     "titolo": "Tutte le foto scelte",
+     "durata": 60,
+     "formato": "9:16",
+     "prompt": "Includi ogni foto scelta e collegale con brevi clip."
+    },
+    {
+     "titolo": "Voci originali",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Conversazioni o racconti originali abbinati ai momenti giusti."
+    },
+    {
+     "titolo": "Film senza testo",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Solo immagini e audio, senza titoli né didascalie."
+    },
+    {
+     "titolo": "Una storia breve",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Un solo momento con inizio e fine chiari."
+    },
+    {
+     "titolo": "Ricordi nostalgici",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Ritmo lento, colori sobri, persone sempre riconoscibili."
+    },
+    {
+     "titolo": "Partenza e arrivo",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Preparativi, partenza, viaggio e arrivo in ordine."
+    },
+    {
+     "titolo": "Momenti di quiete",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Lascia durare un'espressione, una pausa o un movimento senza tagli inutili."
+    },
+    {
+     "titolo": "Correzione nome o luogo",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Correggi un nome o un luogo nel titolo, storia invariata."
+    }
+   ]
+  },
+  {
+   "id": "music-culture",
+   "nome": "Musica, spettacolo e cultura",
+   "sito": "Music, performance & cultural stories",
+   "sottocategorie": [
+    "Produzione di beat",
+    "Concerti",
+    "Storia del cibo",
+    "Danza",
+    "Trailer con filmati d'archivio"
+   ],
+   "nota": "",
+   "brief": [
+    {
+     "titolo": "Momento completo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Una frase musicale, una sequenza o una scena intera con audio e finale originali."
+    },
+    {
+     "titolo": "Dal processo al risultato",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Preparazione registrata collegata al risultato che ha prodotto."
+    },
+    {
+     "titolo": "Dettagli nel contesto",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Un dettaglio in primo piano legato alla performance o alla spiegazione."
+    },
+    {
+     "titolo": "Storia narrata",
+     "durata": 50,
+     "formato": "9:16",
+     "prompt": "Narrazione registrata abbinata a riprese e immagini pertinenti."
+    },
+    {
+     "titolo": "Teaser breve",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Un momento e chiusura sulla sua conclusione reale."
+    },
+    {
+     "titolo": "Video senza testo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Audio e contenuti originali, senza titoli."
+    },
+    {
+     "titolo": "Montaggio da riferimento",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Ritmo o stile dal riferimento, storia tua."
+    },
+    {
+     "titolo": "Serie creativa",
+     "durata": 40,
+     "formato": "9:16",
+     "prompt": "Intro e chiusura costanti, storia propria per ogni episodio."
+    },
+    {
+     "titolo": "Video per il sito",
+     "durata": 60,
+     "formato": "16:9",
+     "prompt": "Inquadrature più larghe per mostrare i dettagli su un sito."
+    },
+    {
+     "titolo": "Correzione titoli e grafiche",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Correggi un titolo o una grafica senza cambiare la storia."
+    }
+   ]
+  },
+  {
+   "id": "agency-delivery",
+   "nome": "Consegne ai clienti e revisioni",
+   "sito": "Client deliverables & revision workflows",
+   "sottocategorie": [
+    "Campagne per attività locali",
+    "Serie di interviste",
+    "Casi studio di prodotto",
+    "Social di location",
+    "Clienti moda"
+   ],
+   "nota": "Utile quando prepari video per un cliente (proprietà, SGR, collega) e devi fare più versioni.",
+   "brief": [
+    {
+     "titolo": "Prima bozza per il cliente",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Apertura, messaggio principale e chiusura dal brief approvato."
+    },
+    {
+     "titolo": "Riferimento del cliente",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Ritmo o stile dei titoli dal riferimento, riprese e testi approvati del cliente."
+    },
+    {
+     "titolo": "Modifica richiesta",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Applica solo la modifica chiesta e lascia invariate le parti approvate."
+    },
+    {
+     "titolo": "Aggiornamento testi",
+     "durata": 25,
+     "formato": "9:16",
+     "prompt": "Sostituisci data o messaggio superati con il testo attuale."
+    },
+    {
+     "titolo": "Versione corta",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Un solo messaggio con le riprese che lo sostengono."
+    },
+    {
+     "titolo": "Versione senza grafiche",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Senza titoli, didascalie o loghi, da completare a cura del cliente."
+    },
+    {
+     "titolo": "Serie per il cliente",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Stile della serie approvato con nuove riprese."
+    },
+    {
+     "titolo": "Verifica affermazioni",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Ogni affermazione con la ripresa che la dimostra; togli quelle senza riscontro."
+    },
+    {
+     "titolo": "Versione orizzontale",
+     "durata": 40,
+     "formato": "16:9",
+     "prompt": "Inquadratura larga per dimostrazioni o interazioni."
+    },
+    {
+     "titolo": "Versione per la revisione",
+     "durata": 35,
+     "formato": "9:16",
+     "prompt": "Ultimo testo approvato e fatti ancora da confermare segnalati."
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "nome": "Prodotti e offerte",
+   "sito": "Products & offers",
+   "sottocategorie": [
+    "San Valentino",
+    "Festa della mamma",
+    "Natale",
+    "Black Friday",
+    "Matrimoni e luna di miele"
+   ],
+   "nota": "Il sito ha 20 gruppi di prodotti; qui un prompt di partenza per ciascuno. Le sottocategorie sono le ricorrenze.",
+   "brief": [
+    {
+     "titolo": "Pacchetti luna di miele",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video per un pacchetto luna di miele: luoghi, momenti di coppia, cosa è incluso, chiusura con prezzo e come prenotare."
+    },
+    {
+     "titolo": "Vacanze in famiglia",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video per una vacanza in famiglia: attività per i bambini, camere, servizi, chiusura con l'offerta."
+    },
+    {
+     "titolo": "Tour ed esperienze",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video per un tour o un'esperienza: cosa si vive passo per passo, durata, punto d'incontro, prenotazione."
+    },
+    {
+     "titolo": "Prodotti e kit per unghie",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del kit: contenuto, applicazione, risultato, invito all'acquisto."
+    },
+    {
+     "titolo": "Skincare e trucco",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del prodotto: texture, applicazione, risultato sulla pelle, beneficio principale."
+    },
+    {
+     "titolo": "Appuntamenti in salone",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video di un trattamento specifico: prima, durante, dopo, durata e prenotazione."
+    },
+    {
+     "titolo": "Abbigliamento e accessori",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del capo: vestibilità, dettagli, abbinamenti, prezzo e dove acquistarlo."
+    },
+    {
+     "titolo": "Gioielli e regali personalizzati",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del gioiello: dettagli, personalizzazione, confezione regalo, scadenza per ordinare."
+    },
+    {
+     "titolo": "Festa del papà",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video per la Festa del papà: il prodotto o l'esperienza come regalo, data e offerta."
+    },
+    {
+     "titolo": "Black Friday",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video per il Black Friday: prodotti in offerta, sconto ben visibile, scadenza."
+    },
+    {
+     "titolo": "Ringraziamento",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video per una cena o un'offerta del Ringraziamento: menu, tavola, prenotazione."
+    },
+    {
+     "titolo": "Regali di Natale",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video natalizio: idee regalo, atmosfera, ultimi giorni utili per ordinare."
+    },
+    {
+     "titolo": "Menu delle feste",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del menu delle feste: piatti, prezzo a persona, prenotazione."
+    },
+    {
+     "titolo": "Casa: contenitori e arredo",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del prodotto per la casa: prima e dopo nell'ambiente, misure, prezzo."
+    },
+    {
+     "titolo": "Cucina e caffè",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video dell'utensile o del caffè: preparazione, risultato, beneficio."
+    },
+    {
+     "titolo": "Prodotti per animali",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del prodotto con l'animale che lo usa, beneficio, dove comprarlo."
+    },
+    {
+     "titolo": "Corsi e coaching",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del corso: cosa si impara, per chi è, come iscriversi."
+    },
+    {
+     "titolo": "Servizi locali su appuntamento",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video del servizio: lavoro reale, risultato, come prenotare."
+    },
+    {
+     "titolo": "Immobili e spazi prenotabili",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video dell'immobile o dello spazio: ambienti principali, servizi, disponibilità e contatti."
+    },
+    {
+     "titolo": "Dimostrazioni di software",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Video di una funzione del software: problema, azione, risultato."
+    }
+   ]
+  },
+  {
+   "id": "editing",
+   "nome": "Operazioni di editing e formati",
+   "sito": "Editing operations & formats",
+   "sottocategorie": [
+    "Generale"
+   ],
+   "nota": "Il sito elenca 22 gruppi di operazioni; qui un prompt di partenza per ciascuno.",
+   "brief": [
+    {
+     "titolo": "Video per i social",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Montaggio verticale veloce con titolo di aggancio nei primi 2 secondi e sottotitoli dinamici."
+    },
+    {
+     "titolo": "Pubblicità e demo di prodotto",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Annuncio con aggancio, beneficio principale, prova visiva e invito all'azione finale."
+    },
+    {
+     "titolo": "Comunicazione aziendale",
+     "durata": 45,
+     "formato": "16:9",
+     "prompt": "Video istituzionale sobrio: messaggio chiaro, persone e luoghi reali, logo nel finale."
+    },
+    {
+     "titolo": "Tutorial e formazione",
+     "durata": 60,
+     "formato": "16:9",
+     "prompt": "Spiegazione in passaggi numerati, ogni passaggio con la sua ripresa, sottotitoli classici."
+    },
+    {
+     "titolo": "Celebrazioni personali",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Racconto emozionante di una festa con foto e clip, musica dolce."
+    },
+    {
+     "titolo": "Inviti",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Invito con data, ora e luogo ben leggibili e immagini dell'occasione."
+    },
+    {
+     "titolo": "Messaggi stagionali",
+     "durata": 15,
+     "formato": "9:16",
+     "prompt": "Auguri di stagione con immagini del tuo lavoro e i tuoi contatti."
+    },
+    {
+     "titolo": "Storie dei creator",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Racconto in prima persona con te in camera e clip che illustrano."
+    },
+    {
+     "titolo": "Musica e danza",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Tagli a tempo di musica, movimenti mai interrotti a metà."
+    },
+    {
+     "titolo": "Highlights di gioco",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "I momenti migliori, ognuno completo, con finale chiaro."
+    },
+    {
+     "titolo": "Highlights sportivi",
+     "durata": 20,
+     "formato": "9:16",
+     "prompt": "Azioni complete e reazioni, ritmo crescente."
+    },
+    {
+     "titolo": "Intro e outro",
+     "durata": 5,
+     "formato": "16:9",
+     "prompt": "Sigla breve con logo e titolo, da mettere all'inizio o alla fine dei video."
+    },
+    {
+     "titolo": "Foto e slideshow",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Sequenza di foto con lento effetto di avvicinamento e dissolvenze morbide."
+    },
+    {
+     "titolo": "Layout e sovrimpressioni",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Schermo diviso o immagine nell'immagine per mostrare due cose insieme."
+    },
+    {
+     "titolo": "Ritaglio, formato e rotazione",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Adatta il video al nuovo formato seguendo il soggetto principale."
+    },
+    {
+     "titolo": "Taglio, accorcia e unisci",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Unisci le clip, togli le parti inutili e tieni solo i momenti migliori."
+    },
+    {
+     "titolo": "Parlato e sottotitoli",
+     "durata": 45,
+     "formato": "9:16",
+     "prompt": "Togli pause ed esitazioni e aggiungi sottotitoli fedeli al parlato."
+    },
+    {
+     "titolo": "Titoli e grafiche",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Titoli puliti nei momenti chiave, nel nostro stile oro e blu notte."
+    },
+    {
+     "titolo": "Audio originale",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Mantieni il suono originale, musica bassa o assente."
+    },
+    {
+     "titolo": "Tempi e transizioni",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Transizioni coerenti (tagli netti o dissolvenze), ritmo regolare."
+    },
+    {
+     "titolo": "Colore e luce",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Uniforma i colori di tutte le clip con un look naturale e luminoso."
+    },
+    {
+     "titolo": "File sorgente e dispositivi",
+     "durata": 30,
+     "formato": "9:16",
+     "prompt": "Unisci clip da telefoni diversi uniformando formato, luce e audio."
+    }
+   ]
+  }
+ ]
+}
