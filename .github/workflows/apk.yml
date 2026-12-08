@@ -5,6 +5,11 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: build
+  cancel-in-progress: true
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -49,3 +54,25 @@ jobs:
           tag_name: v1.0.${{ github.run_number }}
           name: Studio AB Video 1.0.${{ github.run_number }}
           files: Studio-AB-Video.apk
+  pc:
+    # versione per il computer: si apre dal browser su lallabo.github.io/studio-ab-video
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Notebook del motore aggiornato
+        run: python3 ../tools/build_notebook.py
+      - run: npm ci && npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: app/dist
+      - id: deploy
+        uses: actions/deploy-pages@v5
