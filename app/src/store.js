@@ -90,7 +90,7 @@ export async function ls(path) {
   try {
     for await (const f of listFiles({ repo: repo(), ...cred(), path, expand: false })) out.push(f);
   } catch (e) {
-    if (/404|not found/i.test(String(e?.message || e))) return [];
+    if (/404|not found|does not exist/i.test(String(e?.message || e))) return []; // cartella ancora vuota
     throw e;
   }
   return out;
