@@ -38,6 +38,8 @@ header.top { position: sticky; top: 0; z-index: 5; display: flex; align-items: c
 .status-pill { display: flex; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 6px 12px; font-size: 12px; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #5b6474; display: inline-block; }
 .dot.on { background: var(--ok); box-shadow: 0 0 0 4px rgba(127, 200, 160, .18); }
+.dot.wait { background: #e0b95c; box-shadow: 0 0 0 4px rgba(224, 185, 92, .18); animation: pulse 1.4s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .35; } }
 
 main { padding: 0 18px calc(100px + var(--safe-b)); }
 .view { animation: fade .35s ease; }

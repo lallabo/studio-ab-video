@@ -53,7 +53,7 @@ export async function startEngine() {
     try { data = JSON.parse(data); } catch { /* testo semplice */ }
   }
   if (status >= 300 || data?.error) {
-    const msg = data?.error || data?.message || `errore ${status}`;
+    const msg = data?.error?.message || (typeof data?.error === "string" ? data.error : "") || data?.message || `errore ${status}`;
     if (status === 401 || status === 403) throw new Error(`Kaggle rifiuta la chiave (${msg}). Controlla utente e chiave API.`);
     throw new Error(`Kaggle: ${msg}`);
   }

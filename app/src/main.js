@@ -911,14 +911,22 @@ function viewMotore() {
   const card = h("section", { class: "card engine" }, h("p", { class: "muted" }, "Controllo il motore…"));
   const paintHb = (hb) => {
     const on = engineOn(hb);
+    const starting = !on && state.startedAt && Date.now() - state.startedAt < 20 * 60 * 1000;
     card.replaceChildren(
-      h("div", { class: "engine-head" }, h("span", { class: `dot ${on ? "on" : ""}` }), h("h3", {}, on ? (hb.job ? "Al lavoro" : "Acceso, in attesa") : "Spento")),
+      h("div", { class: "engine-head" }, h("span", { class: `dot ${on ? "on" : starting ? "wait" : ""}` }),
+        h("h3", {}, on ? (hb.job ? "Al lavoro" : "Acceso, in attesa") : starting ? "In accensione su Kaggle…" : "Spento")),
+      starting ? h("p", {}, `Richiesta inviata alle ${new Date(state.startedAt).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit" })}. Kaggle impiega 3–10 minuti (la prima volta anche di più): il pallino diventa verde da solo. Per vedere cosa sta facendo tocca «Apri su Kaggle».`) : null,
       on && hb.job ? h("p", {}, `${hb.job_title || hb.job}: ${hb.stage || ""} (${Math.round((hb.progress || 0) * 100)}%)`) : null,
       hb ? h("p", { class: "hint" }, `Ultimo segnale ${ago(hb.ts)}${hb.gpu ? ` · ${hb.gpu}` : ""}${hb.avg_job_min ? ` · media ${hb.avg_job_min} min a video` : ""}`) : h("p", { class: "hint" }, "Il motore non è mai stato avviato."),
       h("div", { class: "row wrap" },
         h("button", { class: "btn primary", onclick: (e) => busy(e.target, "Avvio…", async () => {
-          try { const r = await startEngine(); toast(`Motore in avvio (versione ${r.version ?? "nuova"}): pronto tra 3–10 minuti.`); } catch (err) {
-            toast(err.message, "err");
+          try {
+            const r = await startEngine();
+            state.startedAt = Date.now();
+            paintHb(state.hb);
+            toast(`Motore in avvio (versione ${r.version ?? "nuova"}): pronto tra 3–10 minuti.`);
+          } catch (err) {
+            alert(`Il motore non è partito.\n\n${err.message}\n\nFai uno screenshot di questo messaggio e mandalo a chi ti assiste.`);
             if (confirm("Vuoi aprire il notebook su Kaggle e avviarlo a mano (Save Version → Save & Run All)?")) openExternal(kernelUrl());
           }
         }) }, on ? "Riavvia" : "Avvia motore"),
@@ -926,6 +934,12 @@ function viewMotore() {
         on ? h("button", { class: "btn ghost", onclick: (e) => busy(e.target, "…", async () => { await S.stopEngine(); toast("Spegnimento richiesto: finisce il video in corso."); }) }, "Spegni") : null));
   };
   S.heartbeat().then((hb) => { state.hb = hb; paintHb(hb); }).catch(() => paintHb(null));
+  // controlla da solo ogni 30 secondi mentre la scheda Motore è aperta
+  clearInterval(state.hbTimer);
+  state.hbTimer = setInterval(() => {
+    if (state.tab !== "motore" || document.hidden || !card.isConnected) return;
+    S.heartbeat().then((hb) => { state.hb = hb; paintHb(hb); }).catch(() => {});
+  }, 30000);
   v.append(card);
 
   // Kaggle
