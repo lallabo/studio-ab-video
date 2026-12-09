@@ -24,6 +24,25 @@ base)
   $UVP -p "$ROOT/venv-wan/bin/python" "diffusers>=0.36" "transformers>=4.57,<5" "accelerate>=1.8" "peft>=0.17" \
       "gguf>=0.10" "huggingface_hub>=0.34" ftfy sentencepiece protobuf imageio imageio-ffmpeg \
       faster-whisper "rembg[gpu]" pillow numpy soundfile torchsde "opencv-python-headless<5"
+  # controllo: torchvision deve corrispondere a torch, altrimenti alcuni modelli non si caricano
+  "$ROOT/venv-wan/bin/python" - <<'EOF' || true
+import subprocess, sys
+try:
+    import torchvision  # noqa: F401
+    from torchvision.ops import nms  # noqa: F401
+    print("torchvision ok")
+except Exception as e:
+    import torch
+    major, minor = (int(x) for x in torch.__version__.split("+")[0].split(".")[:2])
+    tv = f"0.{minor + 15}.*" if major == 2 else None
+    cu = (torch.version.cuda or "").replace(".", "")
+    print(f"torchvision non compatibile ({type(e).__name__}): installo torchvision {tv} per torch {torch.__version__}")
+    if tv:
+        cmd = ["uv", "pip", "install", "-q", "-p", sys.executable, f"torchvision=={tv}", "--no-deps"]
+        if cu:
+            cmd += ["--index-url", f"https://download.pytorch.org/whl/cu{cu}"]
+        subprocess.run(cmd, check=False)
+EOF
   # caratteri (licenza OFL) per titoli e sottotitoli
   mkdir -p "$HERE/fonts"
   [ -f "$HERE/fonts/Montserrat-SemiBold.ttf" ] || curl -sSfL -o "$HERE/fonts/Montserrat-SemiBold.ttf" \
