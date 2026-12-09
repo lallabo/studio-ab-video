@@ -21,7 +21,7 @@ base)
   if [ ! -x "$ROOT/venv-wan/bin/python" ]; then
     uv venv -q --system-site-packages "$ROOT/venv-wan"
   fi
-  $UVP -p "$ROOT/venv-wan/bin/python" "diffusers>=0.36" "transformers>=4.55" "accelerate>=1.8" "peft>=0.17" \
+  $UVP -p "$ROOT/venv-wan/bin/python" "diffusers>=0.36" "transformers>=4.57,<5" "accelerate>=1.8" "peft>=0.17" \
       "gguf>=0.10" "huggingface_hub>=0.34" ftfy sentencepiece protobuf imageio imageio-ffmpeg \
       faster-whisper "rembg[gpu]" pillow numpy soundfile torchsde "opencv-python-headless<5"
   # caratteri (licenza OFL) per titoli e sottotitoli
@@ -118,7 +118,7 @@ EOF
   ;;
 llm)
   # Qwen2.5-VL-7B-Instruct in 4 bit (si scarica al primo uso, circa 16 GB)
-  $UVP -p "$ROOT/venv-wan/bin/python" "bitsandbytes>=0.45" "transformers>=4.55" "accelerate>=1.8"
+  $UVP -p "$ROOT/venv-wan/bin/python" "bitsandbytes>=0.45" "transformers>=4.57,<5" "accelerate>=1.8"
   ;;
 audio)
   # Demucs (separazione voce/fondo) nello stesso ambiente della voce clonata
