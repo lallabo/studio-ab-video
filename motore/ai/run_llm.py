@@ -19,25 +19,34 @@ def log(*a):
     print(*a, flush=True)
 
 
-def explain_import_error():
-    """Se l'import fallisce, mostra la causa vera (la libreria nasconde l'errore originale)."""
+def import_errors():
+    """Causa vera di un import fallito, in poche righe (la libreria nasconde l'errore originale)."""
     import importlib
-    import traceback
-    for mod in ("torchvision", "transformers.models.auto.processing_auto",
-                "transformers.models.qwen2_5_vl.modeling_qwen2_5_vl", "bitsandbytes"):
+    out = []
+    for mod in ("torchvision", "transformers.models.qwen2_5_vl.processing_qwen2_5_vl",
+                "transformers.models.qwen2_5_vl.modeling_qwen2_5_vl", "transformers.models.auto.processing_auto",
+                "bitsandbytes"):
         try:
             importlib.import_module(mod)
-            log(f"[diagnosi] {mod}: ok")
-        except Exception:  # noqa: BLE001
-            log(f"[diagnosi] {mod}: ERRORE\n{traceback.format_exc(limit=3)}")
+        except Exception as e:  # noqa: BLE001
+            cause = e
+            while cause.__cause__ is not None:
+                cause = cause.__cause__
+            out.append(f"{mod.split('.')[-1]} -> {type(cause).__name__}: {str(cause)[:220]}")
+    return out
 
 
 def load():
+    # import diretti del modello e del suo processore: evitano il caricamento "automatico"
+    # di tutti gli altri modelli, che su Kaggle può fallire per pacchetti estranei
     try:
-        from transformers import AutoProcessor, BitsAndBytesConfig, Qwen2_5_VLForConditionalGeneration
-    except Exception:
-        explain_import_error()
-        raise
+        from transformers import BitsAndBytesConfig
+        from transformers.models.qwen2_5_vl.modeling_qwen2_5_vl import Qwen2_5_VLForConditionalGeneration
+        from transformers.models.qwen2_5_vl.processing_qwen2_5_vl import Qwen2_5_VLProcessor as AutoProcessor
+    except Exception as e:  # noqa: BLE001
+        diag = import_errors()
+        log("[diagnosi] " + " | ".join(diag))
+        raise RuntimeError("Import del modello non riuscito. Cause: " + (" | ".join(diag) or str(e))) from None
     q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
                            bnb_4bit_compute_dtype=torch.float16)
     model = Qwen2_5_VLForConditionalGeneration.from_pretrained(MODEL, quantization_config=q, device_map="cuda:0",
