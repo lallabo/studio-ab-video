@@ -25,7 +25,7 @@ import media as M  # noqa: E402
 import pipelines  # noqa: E402
 from hub import Hub, now_iso  # noqa: E402
 
-VERSION = "1.2.0"
+VERSION = "1.3.2-" + os.environ.get("SABV_CODE", "locale")
 ROOT = os.environ.get("SABV_ROOT", "/tmp/sabv")
 IDLE_MIN = float(os.environ.get("SABV_IDLE_MIN", "20"))
 MAX_HOURS = float(os.environ.get("SABV_MAX_HOURS", "11.3"))  # Kaggle chiude a 12 h
@@ -59,6 +59,7 @@ class Engine:
         self.stage_msg = ""
         self.started = time.time()
         self.start_iso = now_iso()
+        self.boot = f"{int(time.time())}-{os.getpid()}"
         self.last_beat = 0.0
         self.avatars: dict[str, dict] = {}
         self.timings: list[float] = []
@@ -206,6 +207,7 @@ class Engine:
         except Exception:  # noqa: BLE001
             pass
         data = {"state": state, "ts": now_iso(), "version": VERSION, "gpu": gpu,
+                "boot": self.boot, "started": self.start_iso,
                 "job": self.job_id, "job_title": self.job_title, "stage": self.stage_msg,
                 "progress": self.progress, "uptime_min": round((time.time() - self.started) / 60),
                 "avg_job_min": round(sum(self.timings) / len(self.timings) / 60, 1) if self.timings else None}
@@ -298,6 +300,11 @@ class Engine:
             if stop.get("ts", "") >= self.start_iso:
                 print("Spegnimento richiesto dall'app.", flush=True)
                 break
+            # se nel frattempo è partito un motore più nuovo, lascio a lui il lavoro (evita codice vecchio)
+            hb = self.hub.read_json("engine/heartbeat.json", fresh=True) or {}
+            if hb.get("boot") and hb.get("boot") != self.boot and hb.get("started", "") > self.start_iso:
+                print(f"È partito un motore più nuovo ({hb.get('version')}): mi spengo.", flush=True)
+                return
             try:
                 todo = self.pending()
             except Exception as e:  # noqa: BLE001
