@@ -19,13 +19,30 @@ def log(*a):
     print(*a, flush=True)
 
 
+def explain_import_error():
+    """Se l'import fallisce, mostra la causa vera (la libreria nasconde l'errore originale)."""
+    import importlib
+    import traceback
+    for mod in ("torchvision", "transformers.models.auto.processing_auto",
+                "transformers.models.qwen2_5_vl.modeling_qwen2_5_vl", "bitsandbytes"):
+        try:
+            importlib.import_module(mod)
+            log(f"[diagnosi] {mod}: ok")
+        except Exception:  # noqa: BLE001
+            log(f"[diagnosi] {mod}: ERRORE\n{traceback.format_exc(limit=3)}")
+
+
 def load():
-    from transformers import AutoProcessor, BitsAndBytesConfig, Qwen2_5_VLForConditionalGeneration
+    try:
+        from transformers import AutoProcessor, BitsAndBytesConfig, Qwen2_5_VLForConditionalGeneration
+    except Exception:
+        explain_import_error()
+        raise
     q = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_use_double_quant=True,
                            bnb_4bit_compute_dtype=torch.float16)
     model = Qwen2_5_VLForConditionalGeneration.from_pretrained(MODEL, quantization_config=q, device_map="cuda:0",
                                                                torch_dtype=torch.float16)
-    proc = AutoProcessor.from_pretrained(MODEL, min_pixels=128 * 28 * 28, max_pixels=448 * 448)
+    proc = AutoProcessor.from_pretrained(MODEL, min_pixels=128 * 28 * 28, max_pixels=448 * 448, use_fast=False)
     return model, proc
 
 
