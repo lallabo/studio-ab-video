@@ -917,10 +917,12 @@ function viewMotore() {
         h("h3", {}, on ? (hb.job ? "Al lavoro" : "Acceso, in attesa") : starting ? "In accensione su Kaggle…" : "Spento")),
       starting ? h("p", {}, `Richiesta inviata alle ${new Date(state.startedAt).toLocaleTimeString("it-IT", { hour: "2-digit", minute: "2-digit" })}. Kaggle impiega 3–10 minuti (la prima volta anche di più): il pallino diventa verde da solo. Per vedere cosa sta facendo tocca «Apri su Kaggle».`) : null,
       on && hb.job ? h("p", {}, `${hb.job_title || hb.job}: ${hb.stage || ""} (${Math.round((hb.progress || 0) * 100)}%)`) : null,
-      hb ? h("p", { class: "hint" }, `Ultimo segnale ${ago(hb.ts)}${hb.gpu ? ` · ${hb.gpu}` : ""}${hb.avg_job_min ? ` · media ${hb.avg_job_min} min a video` : ""}`) : h("p", { class: "hint" }, "Il motore non è mai stato avviato."),
+      hb ? h("p", { class: "hint" }, `Ultimo segnale ${ago(hb.ts)}${hb.version ? ` · versione ${hb.version}` : ""}${hb.gpu ? ` · ${hb.gpu}` : ""}${hb.avg_job_min ? ` · media ${hb.avg_job_min} min a video` : ""}`) : h("p", { class: "hint" }, "Il motore non è mai stato avviato."),
       h("div", { class: "row wrap" },
         h("button", { class: "btn primary", onclick: (e) => busy(e.target, "Avvio…", async () => {
           try {
+            // «Riavvia»: prima spegne il motore acceso, così non resta in giro una versione vecchia
+            if (on) await S.stopEngine();
             const r = await startEngine();
             state.startedAt = Date.now();
             paintHb(state.hb);
